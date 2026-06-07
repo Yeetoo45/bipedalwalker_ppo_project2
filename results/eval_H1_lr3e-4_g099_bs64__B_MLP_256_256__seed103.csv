@@ -1,0 +1,4 @@
+run_name,hyperparameter_set,architecture,layers,activation,learning_rate,gamma,batch_size,seed,timesteps,mean_reward,std_reward,mean_episode_length,std_episode_length,n_eval_episodes
+H1_lr3e-4_g099_bs64__B_MLP_256_256__seed103,H1_lr3e-4_g099_bs64,B_MLP_256_256,"[256, 256]",ReLU,0.0003,0.99,64,103,5000,-110.21710099999999,4.971054921731685,691.0,742.3540934082603,5
+H1_lr3e-4_g099_bs64__B_MLP_256_256__seed103,H1_lr3e-4_g099_bs64,B_MLP_256_256,"[256, 256]",ReLU,0.0003,0.99,64,103,10000,-104.55006180000001,8.779778974145383,991.4,745.3991145688329,5
+H1_lr3e-4_g099_bs64__B_MLP_256_256__seed103,H1_lr3e-4_g099_bs64,B_MLP_256_256,"[256, 256]",ReLU,0.0003,0.99,64,103,15000,-98.528684,14.813649843396906,679.8,751.4267495904043,5

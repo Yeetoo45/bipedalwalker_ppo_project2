@@ -1,0 +1,13 @@
+# Python 3.11+
+# BipedalWalker-v3 requires Box2D dependencies. If installation fails on Linux,
+# install system package `swig` first, e.g. sudo apt install swig.
+
+gymnasium[box2d]==1.0.0
+stable-baselines3[extra]==2.4.1
+torch>=2.2.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+imageio>=2.34.0
+moviepy>=1.0.3
+tqdm>=4.66.0

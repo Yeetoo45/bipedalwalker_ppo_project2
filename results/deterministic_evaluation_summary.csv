@@ -1,0 +1,2 @@
+model_path,n_episodes,deterministic,mean_reward,std_reward,mean_episode_length
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,10,True,44.039650203019846,100.1834368592464,1041.7

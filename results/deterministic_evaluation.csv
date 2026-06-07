@@ -1,0 +1,11 @@
+model_path,episode,deterministic,episode_reward,episode_length
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,0,True,-60.71605600230396,480
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,1,True,-11.92474261164898,853
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,2,True,-18.27232515369542,820
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,3,True,-67.57240991597064,425
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,4,True,178.57924201182323,1600
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,5,True,-16.209680903004482,832
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,6,True,145.59226561244577,1600
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,7,True,150.50960950972512,1600
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,8,True,-41.983052374911495,607
+C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip,9,True,182.39365185773931,1600

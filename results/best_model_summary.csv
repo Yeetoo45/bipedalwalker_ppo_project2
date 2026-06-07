@@ -1,0 +1,2 @@
+run_name,hyperparameter_set,architecture,layers,activation,learning_rate,gamma,batch_size,seed,total_timesteps,training_time_sec,final_mean_reward,final_std_reward,final_mean_episode_length,model_path
+H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100,H1_lr3e-4_g099_bs64,A_MLP_64_64,"[64, 64]",ReLU,0.0003,0.99,64,100,100000,450.1502990000881,50.65994999999999,107.65410336127572,958.3,C:\Users\dawid\IO bipedal\bipedalwalker_ppo_project\models\H1_lr3e-4_g099_bs64__A_MLP_64_64__seed100\final_model.zip
